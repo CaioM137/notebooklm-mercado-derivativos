@@ -189,7 +189,7 @@ Prompts que podem ser adaptados para revisar este ou outros temas financeiros no
 
 ![Fontes do NotebookLM](assets/fontes.png)
 
-**Exemplo de interação**
+**Exemplos de interação**
 
 ![Prompt e resposta](assets/prompts.png)
 
