@@ -195,11 +195,6 @@ Prompts que podem ser adaptados para revisar este ou outros temas financeiros no
 
 ![Prompt e resposta](assets/prompts2.png)
 
-**Demonstração em vídeo**
-
-O repositório também contém um vídeo demonstrando a utilização do NotebookLM durante o desenvolvimento deste projeto.
-
-📹 **Arquivo:** `assets/demonstracao.anydesk`
 
 ---
 
